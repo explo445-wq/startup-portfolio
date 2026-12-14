@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신예완 | 2026-2 창업 포트폴리오 & 프로젝트</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Pretendard & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #2563eb 0%, #4f46e5 50%, #0ea5e9 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .card-hover {
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- 상단 네비게이션 바 -->
+    <header class="fixed top-0 left-0 right-0 z-40 glass-nav">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#top" class="flex items-center gap-2 font-extrabold text-lg tracking-tight text-slate-900">
+                <span class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center text-sm font-bold">SY</span>
+                <span>SHIN YEWAN</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#modoo-startup" class="hover:text-blue-600 transition-colors">모두의 창업</a>
+                <a href="#capstone" class="hover:text-blue-600 transition-colors">캡스톤 디자인</a>
+                <a href="#activities" class="hover:text-blue-600 transition-colors">AI · 멘토링 활동</a>
+                <a href="#roadmap" class="hover:text-blue-600 transition-colors">향후 계획</a>
+            </nav>
+            <button onclick="copyPageUrl()" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-blue-600 text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer">
+                URL 복사하기
+            </button>
+        </div>
+    </header>
+
+    <!-- 히어로 섹션 -->
+    <section id="top" class="pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-50/70 via-white to-slate-50">
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/80 text-blue-700 text-xs sm:text-sm font-semibold mb-6">
+                <span class="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
+                2026-2 Entrepreneurship &amp; Tech Portfolio
+            </div>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-slate-900 leading-tight mb-6">
+                2026-2 Entrepreneurship &amp; Tech Portfolio<br class="hidden sm:inline">
+                <span class="gradient-text">신예완 (컴퓨터공학과)</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-600 leading-relaxed mb-8">
+                백석문화대학교 컴퓨터공학과 2학년(학회장·과대표) · AIoT 임베디드 하드웨어 구현부터 온디맨드 플랫폼 비즈니스 설계까지,
+                <strong>모두의 창업 지원 프로젝트</strong>와 <strong>캡스톤 디자인(SafeGuard 팀장)</strong>을 통해 실전 창업 역량을 증명했습니다.
+            </p>
+
+            <!-- 빠른 이동 앵커 버튼 -->
+            <div class="flex flex-wrap items-center justify-center gap-3 mb-10">
+                <a href="#modoo-startup" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition-colors">
+                    01. 모두의 창업 프로젝트 ↓
+                </a>
+                <a href="#capstone" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition-colors">
+                    02. 캡스톤 SafeGuard ↓
+                </a>
+                <a href="#activities" class="px-5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 text-sm font-semibold shadow-sm transition-colors">
+                    03. AI · 리더십 활동 ↓
+                </a>
+            </div>
+
+            <!-- 핵심 요약 지표 카드 -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto">
+                <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                    <div class="text-xs font-semibold text-slate-400 uppercase mb-1">소속 / 리더십</div>
+                    <div class="text-sm sm:text-base font-bold text-slate-800">컴퓨터공학과 2학년</div>
+                    <div class="text-xs text-slate-500 mt-0.5">2학년 학회장 · 과대표</div>
+                </div>
+                <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                    <div class="text-xs font-semibold text-blue-600 uppercase mb-1">창업 지원사업</div>
+                    <div class="text-sm sm:text-base font-bold text-slate-800">모두의 창업 지원</div>
+                    <div class="text-xs text-slate-500 mt-0.5">일반/기술(IT) · 충남</div>
+                </div>
+                <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                    <div class="text-xs font-semibold text-indigo-600 uppercase mb-1">캡스톤 디자인 (팀장)</div>
+                    <div class="text-sm sm:text-base font-bold text-slate-800">SafeGuard 개발</div>
+                    <div class="text-xs text-slate-500 mt-0.5">3조 창의융합 (AIoT)</div>
+                </div>
+                <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                    <div class="text-xs font-semibold text-emerald-600 uppercase mb-1">역량 강화</div>
+                    <div class="text-sm sm:text-base font-bold text-slate-800">AX 워크숍 &amp; 멘토링</div>
+                    <div class="text-xs text-slate-500 mt-0.5">BeF 12기 / 모두의 AI</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 메인 콘텐츠 컨테이너 -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 pb-24">
+
+        <!-- 섹션 1: 모두의 창업 지원 프로젝트 -->
+        <section id="modoo-startup" class="scroll-mt-24">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold tracking-wider text-blue-600 uppercase">01. Startup Venture Proposal</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+                        2026 모두의 창업 지원 프로젝트
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-1">
+                        온디맨드 컴퓨터 방문 수리 매칭 플랫폼 · 책임멘토 기관: 백석대학교 산학협력단
+                    </p>
+                </div>
+                <button onclick="openModal('modooModal')" class="self-start sm:self-auto px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold shadow-sm transition-colors cursor-pointer">
+                    사업화 상세 보기 →
+                </button>
+            </div>
+        <!-- 섹션 2: 캡스톤 디자인 프로젝트 (업그레이드 상세) -->
+        <section id="capstone" class="scroll-mt-24">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold tracking-wider text-indigo-600 uppercase">02. Capstone Design Project</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+                        캡스톤 디자인 3조 - 창의융합 (팀장)
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-1">
+                        AIoT 기반 허리 착용형 낙상 감지 스마트 안전 밴드 ‘SafeGuard’
+                    </p>
+                </div>
+                <button onclick="openModal('capstoneModal')" class="self-start sm:self-auto px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition-colors cursor-pointer">
+                    시스템 아키텍처 상세 보기 →
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- 왼쪽: 기획 배경 및 3단계 감지·알림 워크플로우 -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold">캡스톤 디자인</span>
+                            <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-bold">팀장 (프로젝트 총괄)</span>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">AIoT &amp; Embedded</span>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">Arduino C++</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
+                            SafeGuard: 골든타임을 지키는 허리 착용형 스마트 낙상 안전 밴드
+                        </h3>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6">
+                            고령자 및 1인 가구의 실내 낙상 사고 발생 시 구조 요청 지연으로 골든타임을 놓치는 문제를 해결하기 위해 기획했습니다.
+                            허리에 간편히 착용하는 형태로 <strong>가속도·자이로 충격량과 기압 기반 고도 변화를 복합 분석</strong>해 오작동을 줄이고, 위급 시 보호자 메신저로 즉시 긴급 알림을 전송합니다.
+                        </p>
+                    </div>
+
+                    <!-- 3단계 감지 및 알림 워크플로우 -->
+                    <div>
+                        <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">3-Step Detection &amp; Emergency Alert Workflow</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <div class="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-100">
+                                <div class="inline-flex items-center gap-1.5 text-xs font-extrabold text-indigo-600 mb-1.5">
+                                    <span class="w-5 h-5 rounded-full bg-indigo-600 text-white flex items-center justify-center text-[11px]">1</span>
+                                    복합 감지 · 1차 경고
+                                </div>
+                                <div class="text-sm font-bold text-slate-900 mb-1">낙상 알고리즘 판별</div>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    MPU6050(가속도·자이로) + BMP280(기압 고도차) 복합 데이터로 낙상 감지 시 <strong>능동 부저 경고음</strong> 및 <strong>OLED 알림</strong> 즉시 표시
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-100">
+                                <div class="inline-flex items-center gap-1.5 text-xs font-extrabold text-amber-600 mb-1.5">
+                                    <span class="w-5 h-5 rounded-full bg-amber-500 text-white flex items-center justify-center text-[11px]">2</span>
+                                    오작동 사용자 해제
+                                </div>
+                                <div class="text-sm font-bold text-slate-900 mb-1">즉각적인 알림 취소</div>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    일상 움직임으로 인한 오감지 시 사용자가 유예 시간 내에 <strong>오작동 취소 버튼</strong> 또는 <strong>TTP223 터치 센서</strong>로 즉시 해제 가능
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-rose-50/60 border border-rose-100">
+                                <div class="inline-flex items-center gap-1.5 text-xs font-extrabold text-rose-600 mb-1.5">
+                                    <span class="w-5 h-5 rounded-full bg-rose-600 text-white flex items-center justify-center text-[11px]">3</span>
+                                    보호자 긴급 전송
+                                </div>
+                                <div class="text-sm font-bold text-slate-900 mb-1">Telegram 긴급 구조</div>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    일정 시간 미응답 시 ESP32F Wi-Fi 및 <strong>Telegram Bot API</strong>를 통해 보호자 스마트폰으로 실시간 긴급 구조 알림 자동 발송
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 오른쪽: 하드웨어 & 센서 아키텍처 구성 -->
+                <div class="lg:col-span-5 bg-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                            </svg>
+                            하드웨어 &amp; 센서 아키텍처
+                        </h4>
+                        <div class="space-y-3 text-sm">
+                            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="text-xs font-semibold text-indigo-300 uppercase">Main MCU</span>
+                                    <span class="font-bold text-white">ESP32F 마이크로컨트롤러</span>
+                                </div>
+                                <p class="text-xs text-slate-400">내장 Wi-Fi 기반 고속 센서 연산 및 외부 API 실시간 통신 제어</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="text-xs font-semibold text-indigo-300 uppercase">Inertial Sensor</span>
+                                    <span class="font-bold text-white">MPU6050 (가속도 · 자이로)</span>
+                                </div>
+                                <p class="text-xs text-slate-400">3축 가속도 충격량(SVM) 및 신체 기울기 변화 정밀 감지</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="text-xs font-semibold text-indigo-300 uppercase">Barometer Sensor</span>
+                                    <span class="font-bold text-white">BMP280 (정밀 기압 센서)</span>
+                                </div>
+                                <p class="text-xs text-slate-400">기압 차이를 통한 실제 낙하 수직 고도 변화 이중 검증</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="text-xs font-semibold text-emerald-300 uppercase">UI &amp; Control</span>
+                                    <span class="font-bold text-white">TTP223 · 0.96" OLED · 능동 부저</span>
+                                </div>
+                                <p class="text-xs text-slate-400">터치 센서, OLED 상태 표시, 부저 경보 및 오작동 취소 물리 버튼 통합</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/10 text-xs text-slate-400 flex items-center justify-between">
+                        <span>펌웨어: Arduino C++ 기반 다중 센서 퓨전</span>
+                        <span class="text-indigo-300 font-semibold">프로토타입 구현 완료</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 섹션 3: 2학기 AI · 창업 역량 강화 및 리더십·멘토링 활동 -->
+        <section id="activities" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold tracking-wider text-emerald-600 uppercase">03. AI, Mentoring &amp; Leadership Activities</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+                    2학기 AI 역량 강화 · 멘토링 · 학과 리더십
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-1">
+                    실전 AI 서비스 기획 교육 수료 및 학과 내 기술 멘토링·학생 자치 리더십 수행
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 활동 카드 1 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">2026.11 수료</span>
+                            <span class="text-xs font-medium text-slate-400">모두의 AI 라운지 @천안</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">
+                            AI Career Booster &amp; AX 워크숍
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            천안 모두의 AI 라운지 오프라인 워크숍 및 온라인 부트캠프 과정에 참여하여 생성형 AI 기반 서비스 프로토타이핑과 데이터 자동화 실무 역량을 습득했습니다.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-2">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#AI_프로토타이핑</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#AX_실무워크숍</span>
+                    </div>
+                </div>
+
+                <!-- 활동 카드 2 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-bold">2026.09 ~ 12</span>
+                            <span class="text-xs font-medium text-slate-400">백석문화대학교 BeF 12기</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">
+                            BeF 12기 전공 멘토링 멘토 활동
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            소프트웨어·컴퓨터공학 전공 후배들을 대상으로 정기 코딩·전공 멘토링을 수행하고, 팀 프로젝트를 지도하며 졸업전시회 출품 결과물 도출을 이끌었습니다.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-2">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#전공멘토링</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#졸업전시회_참가</span>
+                    </div>
+                </div>
+
+                <!-- 활동 카드 3 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold">2026학년도</span>
+                            <span class="text-xs font-medium text-slate-400">컴퓨터공학과 학생회</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">
+                            2학년 학회장 및 과대표 리더십
+                        </h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                            컴퓨터공학과 2학년 학회장 및 과대표를 겸임하며 교수진·학생 간 학사 소통 창구 역할을 수행하고, 학과 주요 전공 행사 및 팀 프로젝트 운영을 총괄했습니다.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 pt-2">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#학회장_과대표</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#커뮤니케이션</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 섹션 2: 캡스톤 디자인 프로젝트 -->
+        <section id="capstone" class="scroll-mt-24">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold tracking-wider text-indigo-600 uppercase">02. Capstone Design Project</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+                        캡스톤 디자인 (3조 - 창의융합)
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-1">
+                        AIoT 기반 허리 착용형 낙상 감지 스마트 안전 밴드 ‘SafeGuard’
+                    </p>
+                </div>
+                <button onclick="openModal('capstoneModal')" class="self-start sm:self-auto px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition-colors cursor-pointer">
+                    하드웨어 · 알고리즘 상세 →
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- 왼쪽: 시스템 아키텍처 요약 -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm card-hover">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold">AIoT 헬스케어 · 안전 디바이스</span>
+                        <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">Arduino C++ / ESP32F</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
+                        SafeGuard: 고령자 및 1인 가구 실시간 낙상 감지·긴급 알림 시스템
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6">
+                        기존 낙상 감지 기기의 잦은 오작동과 높은 도입 비용 문제를 해결하기 위해, 다중 센서(가속도·자이로 + 기압 고도 변화) 복합 판별 알고리즘과 즉각적인 보호자 메신저 알림 기능을 결합한 웨어러블 밴드를 제작했습니다.
+                    </p>
+
+                    <!-- 작동 프로세스 4단계 -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                        <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="text-xs font-bold text-indigo-600 mb-1">STEP 01</div>
+                            <div class="text-sm font-bold text-slate-800">착용 및 충격 감지</div>
+                            <div class="text-xs text-slate-500 mt-1">TTP223 착용 확인 및 MPU6050 충격량 측정</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="text-xs font-bold text-indigo-600 mb-1">STEP 02</div>
+                            <div class="text-sm font-bold text-slate-800">고도 변화 검증</div>
+                            <div class="text-xs text-slate-500 mt-1">BMP280 기압 센서로 낙하 높이차 이중 검증</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="text-xs font-bold text-indigo-600 mb-1">STEP 03</div>
+                            <div class="text-sm font-bold text-slate-800">경고 및 오작동 취소</div>
+                            <div class="text-xs text-slate-500 mt-1">OLED·능동 부저 경고 및 취소 버튼 유예 제공</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="text-xs font-bold text-indigo-600 mb-1">STEP 04</div>
+                            <div class="text-sm font-bold text-slate-800">보호자 긴급 알림</div>
+                            <div class="text-xs text-slate-500 mt-1">Wi-Fi & Telegram Bot API 실시간 메시지 발송</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 오른쪽: 주요 하드웨어 및 기술 스택 -->
+                <div class="lg:col-span-5 bg-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-indigo-400"></span>
+                            핵심 하드웨어 및 소프트웨어 구성
+                        </h4>
+                        <div class="space-y-3 text-sm">
+                            <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex justify-between items-center">
+                                <span class="text-slate-300">메인 컨트롤러 (MCU)</span>
+                                <span class="font-bold text-indigo-300">ESP32F (Wi-Fi 내장)</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex justify-between items-center">
+                                <span class="text-slate-300">관성·자세 감지 센서</span>
+                                <span class="font-bold text-indigo-300">MPU6050 (6축 가속도/자이로)</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex justify-between items-center">
+                                <span class="text-slate-300">고도 변화 판별 센서</span>
+                                <span class="font-bold text-indigo-300">BMP280 (정밀 기압 센서)</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex justify-between items-center">
+                                <span class="text-slate-300">입출력 인터페이스</span>
+                                <span class="font-bold text-indigo-300">0.96" OLED · 부저 · TTP223</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-white/5 border border-white/10 flex justify-between items-center">
+                                <span class="text-slate-300">외부 알림 연동</span>
+                                <span class="font-bold text-emerald-300">Telegram Bot API</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/10 text-xs text-slate-400">
+                        * 하드웨어 회로 설계, 3D 하우징 고려 배치 및 다중 센서 퓨전 펌웨어 구현 완료
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 섹션 3: 2학기 AI · 창업 역량 강화 및 멘토링 활동 -->
+        <section id="activities" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-xs font-bold tracking-wider text-emerald-600 uppercase">03. AI & Mentoring Activities</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+                    2학기 창업·AI 역량 강화 및 전공 멘토링
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-1">
+                    실전 AI 서비스 기획 교육 수료 및 학과 후배 대상 기술 멘토링 활동
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- 활동 카드 1 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm card-hover">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">2026.11 수료</span>
+                        <span class="text-xs font-medium text-slate-400">모두의 AI 라운지 (천안)</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">
+                        AI Career Booster & AX 워크숍 프로그램
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        천안 모두의 AI 라운지 오프라인 워크숍 및 온라인 IT 부트캠프 과정에 참여하여 생성형 AI 기반 서비스 프로토타이핑과 데이터 분석·자동화 실무 역량을 강화했습니다.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#AI_프로토타이핑</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#AX_실무워크숍</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#모두의창업_연계</span>
+                    </div>
+                </div>
+
+                <!-- 활동 카드 2 -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm card-hover">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-bold">2026.09 ~ 12</span>
+                        <span class="text-xs font-medium text-slate-400">백석문화대학교 BeF 12기</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">
+                        BeF 12기 전공 멘토링 프로그램 (Team Aven)
+                    </h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        컴퓨터공학 전공 후배들과 팀(Team Aven)을 구성해 정기 멘토링을 진행하며, 기초 프로그래밍 역량 지도와 팀 프로젝트 협업 및 졸업전시회 결과물 도출을 이끌었습니다.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#전공멘토링</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#팀리더십</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">#소프트웨어구현</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 섹션 4: 향후 사업화 및 멘토링 로드맵 -->
+        <section id="roadmap" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm">
+                <div class="max-w-3xl mb-8">
+                    <span class="text-xs font-bold tracking-wider text-blue-600 uppercase">04. Future Execution Roadmap</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+                        향후 창업 추진 및 고도화 계획
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-1">
+                        백석대학교 산학협력단 책임멘토 연계 및 MVP 파일럿 테스트를 통한 단계별 실행 전략
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div class="p-5 rounded-2xl bg-blue-50/60 border border-blue-100">
+                        <div class="text-xs font-extrabold text-blue-600 mb-2">PHASE 1 · 1~3개월</div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">MVP 앱 프로토타입 제작</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            수리 의뢰 접수, 지역 기사 매칭, 선결제 후 완료 시 정산되는 단일 화면 핵심 플로우를 직접 코딩 및 AI 도구로 구현
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-indigo-50/60 border border-indigo-100">
+                        <div class="text-xs font-extrabold text-indigo-600 mb-2">PHASE 2 · 4~6개월</div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">학내·인근 지역 파일럿 검증</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            대학생·직장인 시범 사용자 모집을 통해 적정 수리 견적가, 수수료율, 선결제 전환율 및 기사 운영 매뉴얼 검증
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-emerald-50/60 border border-emerald-100">
+                        <div class="text-xs font-extrabold text-emerald-600 mb-2">PHASE 3 · 7~12개월</div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">서비스 지역 확장 및 수익 다각화</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            충남권 타 대학 및 오피스 상권으로 기사 네트워크 확대, PC 부품 유통 제휴 및 정기 점검 구독 모델 도입
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="bg-slate-900 text-slate-400 py-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div>
+                <span class="font-bold text-white">신예완 (Shin Yewan)</span> · 백석문화대학교 컴퓨터공학과 2학년
+            </div>
+            <div>
+                2026학년도 2학기 창업 교과목 기말 과제 포트폴리오 랜딩페이지
+            </div>
+        </div>
+    </footer>
+
+    <!-- 모달 1: 모두의 창업 상세 보기 -->
+    <div id="modooModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+                <h3 class="text-xl font-extrabold text-slate-900">모두의 창업 지원서 핵심 요약</h3>
+                <button onclick="closeModal('modooModal')" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold cursor-pointer">✕</button>
+            </div>
+            <div class="space-y-5 mt-5 text-sm text-slate-700 leading-relaxed">
+                <div>
+                    <h4 class="font-bold text-blue-600 mb-1">1. 아이템 핵심 정의</h4>
+                    <p>수리 의뢰와 선결제를 앱에서 처리한 뒤 전문 기사가 방문 수리하면, 고객 검수(완료) 시점에 앱 내 입금이 이루어지는 온디맨드 컴퓨터 수리 매칭 플랫폼</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-blue-600 mb-1">2. 경쟁 대안 대비 차별성</h4>
+                    <p>기존 수리점 방문(이동 부담·대기 공백기·비용 불투명)과 지인/커뮤니티 의존(비전문가 진단·2차 파손 위험)의 사각지대를 해소하기 위해 <strong>방문 수리 + 에스크로 안전 결제 + 단계별 실시간 진행 공유</strong>를 결합했습니다.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-blue-600 mb-1">3. 책임멘토 협업 및 보완 계획 (백석대학교 산학협력단)</h4>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>기사 관리 체계:</strong> 검증된 수리 기사 선발 기준 및 작업 기록·리뷰 운영 매뉴얼 설계</li>
+                        <li><strong>가격 알고리즘:</strong> 부품비·인건비·긴급도를 반영한 표준 견적 시스템 검증</li>
+                        <li><strong>법적·보안 이슈:</strong> 수리 중 고객 PC 내 개인정보 유출 방지 약관 및 보안 가이드라인 수립</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 flex justify-end">
+                <button onclick="closeModal('modooModal')" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-blue-600 transition-colors cursor-pointer">닫기</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 모달 2: 캡스톤 디자인 상세 보기 -->
+    <div id="capstoneModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+                <h3 class="text-xl font-extrabold text-slate-900">캡스톤 디자인 (SafeGuard) 기술 상세</h3>
+                <button onclick="closeModal('capstoneModal')" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold cursor-pointer">✕</button>
+            </div>
+            <div class="space-y-5 mt-5 text-sm text-slate-700 leading-relaxed">
+                <div>
+                    <h4 class="font-bold text-indigo-600 mb-1">1. 개발 배경 및 목표</h4>
+                    <p>고령자 및 1인 가구의 실내 낙상 사고 발생 시 골든타임 확보를 위해, 일상생활 움직임과 실제 낙상을 정확히 구분하는 저비용·고신뢰 허리 착용형 AIoT 기기를 개발했습니다.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-indigo-600 mb-1">2. 다중 센서 기반 오작동 방지 알고리즘</h4>
+                    <ul class="list-disc pl-5 space-y-1">
+                        <li><strong>MPU6050:</strong> 급격한 가속도 충격(SVM) 및 기울기 각도 변화를 1차 감지</li>
+                        <li><strong>BMP280:</strong> 낙상 직전과 직후의 기압 차이를 계산해 실제 수직 고도 하강 여부를 2차 검증</li>
+                        <li><strong>TTP223 & 취소 버튼:</strong> 실제 밴드 착용 상태일 때만 동작하며, 경보 발생 후 일정 시간 내 사용자가 직접 취소 가능</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-indigo-600 mb-1">3. 실시간 보호자 긴급 알림 연동</h4>
+                    <p>ESP32F의 Wi-Fi 통신을 통해 별도 전용 앱 설치 없이도 보호자의 스마트폰 <strong>Telegram Bot</strong>으로 즉시 낙상 발생 알림 메시지를 전송합니다.</p>
+                </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-slate-200 flex justify-end">
+                <button onclick="closeModal('capstoneModal')" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-indigo-600 transition-colors cursor-pointer">닫기</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 알림 토스트 메시지 -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-slate-900 text-white text-sm font-medium shadow-lg opacity-0 pointer-events-none transition-opacity duration-300">
+        현재 페이지 URL이 클립보드에 복사되었습니다!
+    </div>
+
+    <script>
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // 모달 바깥 배경 클릭 시 닫기
+        window.addEventListener('click', function (e) {
+            if (e.target.id === 'modooModal') closeModal('modooModal');
+            if (e.target.id === 'capstoneModal') closeModal('capstoneModal');
+        });
+
+        // URL 복사 기능 (iFrame 호환 execCommand 방식)
+        function copyPageUrl() {
+            const tempInput = document.createElement('input');
+            tempInput.value = window.location.href;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const toast = document.getElementById('toast');
+            toast.classList.remove('opacity-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
